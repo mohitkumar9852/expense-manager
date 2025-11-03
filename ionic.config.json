@@ -1,0 +1,7 @@
+{
+  "name": "expense-manager1",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
